@@ -15,8 +15,7 @@ included.*
 
 ## Situação
 
-Em desenvolvimento, mas jogável: menus e partidas funcionam. Testado num **Anbernic RG VITA** (Unisoc T618,
-Mali-G52, Android 12).
+Testado num **Anbernic RG VITA** (Unisoc T618, Mali-G52, Android 12).
 
 O projeto partiu do [PES5-Android](https://github.com/datfooldive/PES5-Android). O que mudou para o PES 4:
 
